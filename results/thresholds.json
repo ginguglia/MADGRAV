@@ -1,0 +1,35 @@
+{
+ "search": "binary search",
+ "detection": "statistic above the threshold of the run (false-alarm rate 1 per year, time slides 1-320)",
+ "runs": {
+  "o3a": {
+   "threshold": 5.643416404724121,
+   "background_yr": 89.43754217767163,
+   "detections": 24,
+   "not_in_catalogue": 1
+  },
+  "o3b": {
+   "threshold": 6.002847671508789,
+   "background_yr": 81.20810272719187,
+   "detections": 14,
+   "not_in_catalogue": 0
+  },
+  "o4a": {
+   "threshold": 5.523080825805664,
+   "background_yr": 106.07987624631936,
+   "detections": 51,
+   "not_in_catalogue": 0
+  },
+  "o4b": {
+   "threshold": 5.222810745239258,
+   "background_yr": 93.95197428343913,
+   "detections": 63,
+   "not_in_catalogue": 1
+  }
+ },
+ "total": {
+  "detections": 152,
+  "not_in_catalogue": 2,
+  "background_yr": 370.67749543462196
+ }
+}
